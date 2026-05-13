@@ -1,0 +1,49 @@
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrm.deps.json
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrm.runtimeconfig.json
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrm.exe
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrmMigration.exe
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrmMigration.deps.json
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrmMigration.runtimeconfig.json
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrmMigration.dll
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrmMigration.pdb
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\Npgsql.dll
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrm.dll
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrm.pdb
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.csproj.AssemblyReference.cache
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.GeneratedMSBuildEditorConfig.editorconfig
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.AssemblyInfoInputs.cache
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.AssemblyInfo.cs
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.csproj.CoreCompileInputs.cache
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.sourcelink.json
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmM.A2280254.Up2Date
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.dll
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\refint\MiniOrmMigration.dll
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.pdb
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.genruntimeconfig.cache
+D:\Study Zone\Astha IT CodeCamp\01 ServerCamp Course\Session 20.5 Mini ORM Assignment\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\ref\MiniOrmMigration.dll
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrm.deps.json
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrm.runtimeconfig.json
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrm.exe
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrmMigration.exe
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrmMigration.deps.json
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrmMigration.runtimeconfig.json
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrmMigration.dll
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrmMigration.pdb
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\Npgsql.dll
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrm.dll
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\bin\Debug\net10.0\MiniOrm.pdb
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.csproj.AssemblyReference.cache
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.GeneratedMSBuildEditorConfig.editorconfig
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.AssemblyInfoInputs.cache
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.AssemblyInfo.cs
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.csproj.CoreCompileInputs.cache
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmM.A2280254.Up2Date
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.dll
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\refint\MiniOrmMigration.dll
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.pdb
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\MiniOrmMigration.genruntimeconfig.cache
+D:\Working Zone\Dotnet Projects\MiniOrm\MiniOrmMigration\obj\Debug\net10.0\ref\MiniOrmMigration.dll

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MiniOrm/MiniOrm.csproj" />
+  <Project Path="MiniOrmMigration/MiniOrmMigration.csproj" />
+</Solution>

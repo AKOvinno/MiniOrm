@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "FtvRylcseGk=",
+  "success": true,
+  "projectFilePath": "D:\\Working Zone\\Dotnet Projects\\MiniOrm\\MiniOrmMigration\\MiniOrmMigration.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\akovi\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\akovi\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\akovi\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
